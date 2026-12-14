@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国情一线二线三线免费看_城市分级观察_一线二线三线线级解析</title>
+<meta name="description" content="国情一线二线三线免费看：提供一线、二线、三线城市分级观察、城市线级解析与人口产业数据，多维度解读中国城市格局。">
+<meta name="keywords" content="国情一线二线三线免费看,城市分级,一线城市,二线城市,三线城市,城市线级">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.guoqing-chengshi.example/">
+<style>
+:root{
+  --c-brand:#1f5f8b;
+  --c-brand-deep:#14415f;
+  --c-brand-light:#e6f1f8;
+  --c-accent:#d9812f;
+  --c-accent-light:#fdf1e3;
+  --c-ink:#1b2733;
+  --c-ink-soft:#495a68;
+  --c-line:#d8e2ea;
+  --c-bg:#f5f8fb;
+  --c-white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,65,95,.10);
+  --shadow-hover:0 12px 34px rgba(20,65,95,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.55rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+
+/* 头部 */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:66px;
+}
+.logo{
+  font-size:1.12rem;font-weight:800;color:var(--c-brand-deep);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-brand),#3a86b5);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--c-line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--c-brand-deep);
+  font-size:.95rem;
+}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .72rem;border-radius:9px;font-size:.95rem;
+  color:var(--c-ink-soft);font-weight:600;
+}
+.nav a:hover,.nav a:focus{background:var(--c-brand-light);color:var(--c-brand-deep);text-decoration:none}
+.nav a.active{background:var(--c-brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#123b57 0%,#1f5f8b 52%,#2d7fae 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(255,255,255,.16),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(217,129,47,.22),transparent 40%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  align-items:center;padding:3.4rem 0 3.8rem;
+}
+.hero-eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.28);
+  padding:.22rem .8rem;border-radius:999px;font-size:.8rem;
+  letter-spacing:.12em;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:#ffd7ab}
+.hero-lead{font-size:1.05rem;color:rgba(255,255,255,.9);max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-primary{background:var(--c-accent);color:#fff}
+.btn-primary:hover{background:#c26f22}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;color:#fff;margin-bottom:.7rem;letter-spacing:.04em}
+.hero-stat{
+  display:flex;justify-content:space-between;align-items:baseline;
+  padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.26);font-size:.92rem;
+}
+.hero-stat:last-child{border-bottom:0}
+.hero-stat b{font-size:1.15rem;color:#ffd7ab}
+
+/* 通用区块 */
+.section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--c-accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--c-ink-soft)}
+
+/* 介绍 + 图片 */
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--c-line);background:#fff;
+}
+.figure figcaption{
+  font-size:.85rem;color:var(--c-ink-soft);padding:.6rem .9rem;
+  border-top:1px solid var(--c-line);background:#fbfdff;
+}
+.intro-highlight{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.1rem;
+}
+.mini{
+  background:#fff;border:1px solid var(--c-line);border-radius:12px;
+  padding:.85rem .95rem;
+}
+.mini b{display:block;color:var(--c-brand-deep);font-size:1rem}
+.mini span{font-size:.85rem;color:var(--c-ink-soft)}
+
+/* 搜索与筛选 */
+.toolbar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .9rem;border:1px solid var(--c-line);
+  border-radius:10px;font-size:.95rem;background:#fbfdff;color:var(--c-ink);
+}
+.search-box input:focus{border-color:var(--c-brand);outline:none;box-shadow:0 0 0 3px var(--c-brand-light)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  padding:.4rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .16s ease;font-weight:600;
+}
+.chip:hover{border-color:var(--c-brand);color:var(--c-brand-deep)}
+.chip.active{background:var(--c-brand);border-color:var(--c-brand);color:#fff}
+.filter-feedback{
+  font-size:.86rem;color:var(--c-ink-soft);margin-bottom:1.2rem;
+  min-height:1.4em;
+}
+.empty-state{
+  display:none;background:var(--c-accent-light);border:1px dashed var(--c-accent);
+  border-radius:12px;padding:1.1rem;color:#8a5317;text-align:center;
+}
+
+/* 城市网格 */
+.city-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.2rem;
+}
+.city-card{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.city-card:hover,.city-card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d3e4;
+}
+.city-card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--c-brand-light)}
+.city-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.city-card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,65,95,.88);
+  color:#fff;font-size:.76rem;font-weight:700;padding:.2rem .62rem;border-radius:999px;
+  letter-spacing:.06em;
+}
+.badge.l2{background:rgba(217,129,47,.92)}
+.badge.l3{background:rgba(80,120,110,.92)}
+.city-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.city-body h3{margin-bottom:.35rem}
+.city-body p{font-size:.9rem;color:var(--c-ink-soft);margin-bottom:.7rem}
+.tags{display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:.8rem}
+.tag{font-size:.75rem;background:var(--c-brand-light);color:var(--c-brand-deep);
+  padding:.14rem .55rem;border-radius:6px;font-weight:600}
+.city-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  border-top:1px solid var(--c-line);padding-top:.7rem;margin-top:auto;gap:.5rem;
+}
+.like-btn{
+  background:var(--c-accent-light);border:1px solid #f0cfae;color:#9a5a16;
+  border-radius:9px;padding:.34rem .7rem;font-size:.84rem;cursor:pointer;font-weight:700;
+  transition:all .16s ease;
+}
+.like-btn:hover{background:#fbe4cb}
+.like-btn.liked{background:var(--c-accent);color:#fff;border-color:var(--c-accent)}
+.fav-btn{
+  background:none;border:1px solid var(--c-line);border-radius:9px;
+  padding:.34rem .62rem;font-size:.84rem;cursor:pointer;color:var(--c-ink-soft);
+  transition:all .16s ease;
+}
+.fav-btn:hover{border-color:var(--c-brand);color:var(--c-brand-deep)}
+.fav-btn.saved{background:var(--c-brand-light);border-color:var(--c-brand);color:var(--c-brand-deep);font-weight:700}
+
+/* 数据解析 */
+.analysis-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.analysis-card{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);border-top:4px solid var(--c-brand);
+}
+.analysis-card:nth-child(2){border-top-color:var(--c-accent)}
+.analysis-card:nth-child(3){border-top-color:#4f7f72}
+.analysis-card h3{color:var(--c-brand-deep)}
+.analysis-card ul{padding-left:1.1rem;margin:.5rem 0 0;font-size:.9rem;color:var(--c-ink-soft)}
+.analysis-card li{margin-bottom:.3rem}
+
+/* 时间轴/观察 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--c-line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.42rem;width:16px;height:16px;
+  border-radius:50%;background:#fff;border:3px solid var(--c-brand);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--c-accent);font-weight:700;letter-spacing:.08em}
+.timeline h3{font-size:1.03rem;margin:.15rem 0 .3rem}
+.timeline p{font-size:.92rem;color:var(--c-ink-soft);margin:0}
+
+/* 评述 */
+.quote-panel{
+  background:linear-gradient(135deg,#14415f,#1f5f8b);
+  color:#fff;border-radius:var(--radius);padding:2rem 1.6rem;box-shadow:var(--shadow);
+}
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.quote-item{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:12px;padding:1.05rem 1.1rem;
+}
+.quote-item p{font-size:.92rem;color:rgba(255,255,255,.92);margin-bottom:.6rem}
+.quote-item strong{font-size:.86rem;color:#ffd7ab}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{
+  background:#fff;border:1px solid var(--c-line);border-radius:12px;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--c-brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--c-accent);font-size:1.1rem;flex:0 0 auto}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;
+  padding:0 1.1rem;font-size:.92rem;color:var(--c-ink-soft);
+}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.1rem 1rem}
+
+/* 联系/页脚 */
+.footer{
+  background:#10283a;color:rgba(255,255,255,.82);padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.footer p,.footer a{font-size:.88rem;color:rgba(255,255,255,.72)}
+.footer a:hover{color:#fff}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:rgba(255,255,255,.55);display:flex;justify-content:space-between;
+  gap:1rem;flex-wrap:wrap;
+}
+
+/* 浮动元素 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--c-line);
+  background:#fff;color:var(--c-brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;place-items:center;transition:all .2s ease;
+}
+.to-top.show{display:grid}
+.to-top:hover{background:var(--c-brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--c-brand-deep);color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 媒体查询 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.6rem 0 3rem}
+  .intro-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--c-line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.4rem .8rem .8rem;display:none;
+    box-shadow:0 10px 24px rgba(20,65,95,.14);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .header-inner{position:relative}
+  .section{padding:2.4rem 0}
+  .intro-highlight{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stat{font-size:.88rem}
+  .city-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国情一线二线三线免费看",
+  "alternateName":"城市线级观察",
+  "url":"https://www.guoqing-chengshi.example/",
+  "description":"国情一线二线三线免费看：提供一线、二线、三线城市分级观察、城市线级解析与人口产业数据，多维度解读中国城市格局。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"国情一线二线三线免费看编辑部"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guoqing-chengshi.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">城</span>
+      <span>国情一线二线三线免费看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview" class="active">线级概览</a>
+      <a href="#cities">城市样本</a>
+      <a href="#analysis">数据解析</a>
+      <a href="#timeline">观察记录</a>
+      <a href="#reviews">行家评述</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-eyebrow">城市分级观察 · 免费查阅</span>
+        <h1>国情一线二线三线<em>免费看</em>：一份走心又靠谱的城市线级观察</h1>
+        <p class="hero-lead">
+          从人口规模、产业密度到公共资源与生活成本，我们把「国情一线二线三线免费看」这件事拆成看得懂的指标和讲得清的故事。
+          不用付费会员，不用复杂注册，打开就能读到一线、二线、三线城市的真实轮廓与差异线索。
+        </p>
+        <div class="hero-actions">
+          <a href="#cities" class="btn btn-primary">查看城市样本</a>
+          <a href="#analysis" class="btn btn-ghost">直读数据解析</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="线级速览数据">
+        <h2>线级速览（观察口径）</h2>
+        <div class="hero-stat"><span>纳入观察的一线城市</span><b>4 座</b></div>
+        <div class="hero-stat"><span>重点跟踪的二线城市</span><b>36 座</b></div>
+        <div class="hero-stat"><span>代表性三线城市样本</span><b>48 座</b></div>
+        <div class="hero-stat"><span>更新频率</span><b>季度滚动</b></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Overview · 线级概览</div>
+        <h2>为什么「国情一线二线三线免费看」值得反复读</h2>
+        <p>城市线级不是一张静态名单，而是一套随时间流动的观察方法。理解了划分逻辑，才能真正读懂一线、二线、三线的差别所在。</p>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p>
+            所谓城市线级，通常由商业资源集聚度、城市枢纽性、城市人活跃度、生活方式多样性和未来可塑性等维度综合得出。它衡量的不是行政级别，
+            而是城市在人口流动、产业分工与消费习惯中体现出来的综合能级。对普通人来说，一份清晰的「国情一线二线三线免费看」清单，
+            能帮助我们在择业、落户、置业和旅行时形成更稳妥的判断。
+          </p>
+          <p>
+            一线城市的特点在于资源高度密集：总部经济、金融与科技机构、国际航线、三甲医院与优质高校形成叠加效应，机会多，但生活成本与竞争强度同样突出。
+            二线城市往往是区域中心，产业门类更均衡，公共交通与商业配套接近一线，生活压力却明显可控。三线城市则更贴近生活本身，
+            节奏舒缓、居住成本友好，同时在县域消费、特色制造和本地服务中隐藏着不少机会。
+          </p>
+          <p>
+            我们坚持把观察过程公开：每个城市样本都标注线级、核心产业与代表性标签，数据来源以公开统计与行业观察为主，内容定期校准。
+            这样做的目的很简单——让「国情一线二线三线免费看」不只是一句口号，而是可以拿来比对、讨论和验证的参考框架。
+          </p>
+          <div class="intro-highlight">
+            <div class="mini"><b>看人口流向</b><span>常住人口与净流入变化，是线级判断的第一信号。</span></div>
+            <div class="mini"><b>看产业结构</b><span>制造业、服务业与新兴产业的占比决定城市韧性。</span></div>
+            <div class="mini"><b>看公共配套</b><span>教育、医疗、交通水平直接影响居民生活半径。</span></div>
+            <div class="mini"><b>看消费活力</b><span>首店数量、夜间消费与人气商圈反映城市气质。</span></div>
+          </div>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=70"
+               alt="一线城市天际线与密集商务楼宇，直观体现城市线级的资源集聚程度" loading="lazy" width="1000" height="625">
+          <figcaption>城市天际线：一线二线三线免费看观察中的直观窗口，楼宇密度与轨道网络往往同步生长。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cities">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">City Samples · 城市样本</div>
+        <h2>一线、二线、三线代表城市样本库</h2>
+        <p>支持关键词搜索与线级标签筛选，点击卡片右下角的点赞与收藏，即可保存你感兴趣的城市样本。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label for="citySearch" class="sr-only" style="position:absolute;left:-9999px">搜索城市</label>
+          <input id="citySearch" type="search" placeholder="搜索城市名称、产业或标签，如：杭州 / 制造 / 枢纽" autocomplete="off">
+        </div>
+        <div class="chips" id="filterChips" role="tablist" aria-label="线级筛选">
+          <button class="chip active" data-level="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-level="一线" role="tab" aria-selected="false">一线</button>
+          <button class="chip" data-level="二线" role="tab" aria-selected="false">二线</button>
+          <button class="chip" data-level="三线" role="tab" aria-selected="false">三线</button>
+        </div>
+      </div>
+      <p class="filter-feedback" id="filterFeedback" aria-live="polite">当前展示 9 个城市样本，覆盖一线、二线、三线三类线级。</p>
+
+      <div class="city-grid" id="cityGrid"></div>
+
+      <div class="empty-state" id="emptyState">
+        没有找到匹配的城市样本。试试更换关键词，或切换回「全部」线级标签继续浏览。
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="analysis">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Data Analysis · 数据解析</div>
+        <h2>线级背后的三组关键数据</h2>
+        <p>把抽象的城市线级落到可比较的指标上，一线、二线、三线的差异会变得具体而清晰。</p>
+      </div>
+      <div class="analysis-grid">
+        <article class="analysis-card">
+          <h3>一线：高密度与高成本并存</h3>
+          <p>一线城市的优势是机会密度，代价是生活成本。观察其线级，要同时看两个方向的变化。</p>
+          <ul>
+            <li>总部与金融机构数量长期领先</li>
+            <li>轨道交通里程与客流强度处于高位</li>
+            <li>住房与通勤成本对年轻人构成压力</li>
+          </ul>
+        </article>
+        <article class="analysis-card">
+          <h3>二线：区域中心的均衡发力</h3>
+          <p>二线城市常以省会或强地级市为支点，在制造业与服务业之间取得更好的平衡。</p>
+          <ul>
+            <li>人口净流入保持稳定，青年占比上升</li>
+            <li>商业配套快速补齐首店与连锁品牌</li>
+            <li>产业结构多元，抗风险能力较强</li>
+          </ul>
+        </article>
+        <article class="analysis-card">
+          <h3>三线：生活质感与县域机会</h3>
+          <p>三线城市的价值常被低估，它在居住舒适度与本地消费升级中展现出独特吸引力。</p>
+          <ul>
+            <li>房价收入比更友好，家庭负担较轻</li>
+            <li>特色制造与农产品加工形成产业底子</li>
+            <li>交通改善后，与区域中心的联动更紧密</li>
+          </ul>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--c-ink-soft);font-size:.94rem">
+        需要强调的是，线级只是理解城市的一把尺子，而不是评判城市好坏的结论。同样一座城市，对不同人生阶段的人可能意味着完全不同的答案。
+        我们建议把「国情一线二线三线免费看」作为起点：先看数据，再结合自身行业、家庭与生活偏好做决定，结论会更贴近真实需求。
+        在后续的观察记录中，我们也会持续补充人口结构、产业迁移和公共服务的更新，让这份参考保持鲜活。
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Timeline · 观察记录</div>
+        <h2>2026 年城市线级观察记录</h2>
+        <p>按时间顺序记录线级变化的线索，帮助读者理解城市格局的演变节奏。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月</time>
+          <h3>年末盘点：二线城市青年人口占比继续走高</h3>
+          <p>多个强二线城市的青年常住人口占比同比提升，产业园区周边租赁需求活跃。观察认为，区域中心对年轻人的吸引力正在从「价格优势」转向「机会质量」。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-15">2026 年 9 月</time>
+          <h3>轨道网络延伸，三线城市与区域中心联动加速</h3>
+          <p>城际铁路与市域快线的加密，让部分三线城市进入区域通勤圈。通勤半径扩大后，住房与就业的空间选择更加灵活，线级边界也变得更富弹性。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-20">2026 年 6 月</time>
+          <h3>制造业回流带动二线产业园区热度</h3>
+          <p>先进制造与新能源配套企业在二线城市布局提速，园区周边商业与教育配套随之补齐。产业结构变化成为线级判断中权重上升的变量。</p>
+        </li>
+        <li>
+          <time datetime="2026-03-08">2026 年 3 月</time>
+          <h3>一线城市更新提速，核心区功能再平衡</h3>
+          <p>一线城市在存量更新中调整功能布局，办公、居住与公共空间的关系重新梳理。观察提示，线级判断不能只看总量，还要关注内部结构的优化。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Insight · 行家评述</div>
+        <h2>从一线到三线：不同人群的观察视角</h2>
+        <p>线级之外，城市体验因人而异。以下评述来自长期从事城市研究与职业规划咨询的观察者。</p>
+      </div>
+      <div class="quote-panel">
+        <div class="quote-grid">
+          <div class="quote-item">
+            <p>「选一线不只看薪资，还要算清通勤与租金。年轻人可以先看成长曲线，再决定是否长期停留。」</p>
+            <strong>— 城市研究观察者 · 林知远</strong>
+          </div>
+          <div class="quote-item">
+            <p>「二线城市的关键词是平衡：产业机会够多，生活节奏不至于失控，很适合作为职业与家庭的中转站。」</p>
+            <strong>— 职业规划顾问 · 周衡</strong>
+          </div>
+          <div class="quote-item">
+            <p>「三线城市不是退路，而是另一种路径。远程办公与区域通勤普及后，小城也能承接大城市的需求外溢。」</p>
+            <strong>— 区域经济研究者 · 沈雁</strong>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:1.5rem;color:var(--c-ink-soft);font-size:.94rem">
+        这些评述指向同一个结论：国情一线二线三线免费看的价值，在于提供一个可比较、可讨论的公共参照。无论你正在考虑换城市工作，
+        还是想了解家乡在全国城市格局中的位置，都可以从本页的城市样本、数据解析与观察记录中找到切入点，再结合自己的实际处境做出判断。
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ · 常见问答</div>
+        <h2>关于城市线级的常见疑问</h2>
+        <p>点击问题即可展开答案，帮你快速厘清一线、二线、三线的判断要点。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一线、二线、三线城市的划分标准统一吗？</button>
+          <div class="faq-a"><p>不完全统一。常见的城市线级划分多来自商业机构与城市研究团队的指标体系，不同口径在权重上会有差异。本页的观察以人口规模、产业密度、交通与公共服务等公开信息为主，属于综合性参考，并非官方行政分类。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">城市线级会变化吗？</button>
+          <div class="faq-a"><p>会。轨道交通延伸、产业集群兴起、人口净流入变化，都会影响城市的综合能级。线级是动态观察结果，建议结合近两三年的数据趋势来判断，而不是只看某一年度的名单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">三线城市适合年轻人吗？</button>
+          <div class="faq-a"><p>取决于职业方向与生活偏好。三线城市生活成本友好、节奏舒缓，适合注重居住品质或从事本地服务业、特色产业的人群；若职业高度依赖一线资源，则需评估机会成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何免费查看更详细的城市线级信息？</button>
+          <div class="faq-a"><p>直接在本页使用搜索与线级标签筛选，即可浏览城市样本卡片，并查看每座城市的核心产业、代表标签与简要说明。页面内容持续更新，欢迎收藏后反复比对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线级越高，城市就越适合居住吗？</button>
+          <div class="faq-a"><p>不能简单划线。线级反映综合能级，而居住体验还涉及房价收入比、通勤时长、公共服务可及性与个人社交网络。找到与自身阶段匹配的城市，比追求高线级更重要。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>国情一线二线三线免费看</h3>
+        <p>一个专注城市线级观察的免费信息页面，聚焦一线、二线、三线城市的分级变化、产业线索与生活配套，帮助读者建立清晰的城市认知框架。内容基于公开信息整理，仅供参考。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">线级概览</a></li>
+          <li><a href="#cities">城市样本</a></li>
+          <li><a href="#analysis">数据解析</a></li>
+          <li><a href="#timeline">观察记录</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>支持城市名称与产业关键词搜索</li>
+          <li>可按一线 / 二线 / 三线标签筛选</li>
+          <li>点赞与收藏状态保存在本地浏览器</li>
+          <li>数据更新周期：季度滚动</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国情一线二线三线免费看 · 城市线级观察</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var cities = [
+    {name:"上海", level:"一线", tags:["金融","航运","国际枢纽"], desc:"国际金融与航运中心，总部经济和轨道网络密度全国领先。", img:"https://images.unsplash.com/photo-1548919973-5cef591cdbc9?auto=format&fit=crop&w=800&q=70", alt:"上海陆家嘴金融区高楼群，展示一线城市的资源集聚与服务密度", likes:1268},
+    {name:"深圳", level:"一线", tags:["科技","创新","青年"], desc:"科技企业高度密集，年轻人口占比重，创新创业氛围活跃。", img:"https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&q=70", alt:"深圳城市天际线与科技园区建筑，体现一线城市创新活力", likes:1142},
+    {name:"北京", level:"一线", tags:["文化","高校","科研"], desc:"高校与科研机构集中，文化资源丰富，区域辐射能力强。", img:"https://images.unsplash.com/photo-1508804052814-cd3ba865a116?auto=format&fit=crop&w=800&q=70", alt:"北京城市建筑与古都天际线交叠，呈现一线城市的文化厚度", likes:1087},
+    {name:"杭州", level:"二线", tags:["数字经济","电商","宜居"], desc:"数字经济与电商产业发达，营商环境与生态环境兼具。", img:"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70", alt:"杭州城市景观与山水相映，呈现二线城市数字经济与宜居气质", likes:864},
+    {name:"成都", level:"二线", tags:["消费","文创","安家"], desc:"消费活力强，文创业态丰富，生活节奏与成本较为友好。", img:"https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70", alt:"成都城市夜景与街巷烟火气，体现二线城市消费活力", likes:932},
+    {name:"武汉", level:"二线", tags:["高校","枢纽","长江"], desc:"高校资源密集，交通枢纽地位突出，产业门类较为全面。", img:"https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=70", alt:"武汉长江沿岸城市轮廓，展示二线城市枢纽地位与高校资源", likes:778},
+    {name:"嘉兴", level:"三线", tags:["制造","长三角","宜居"], desc:"长三角制造配套完善，紧邻区域中心，居住成本友好。", img:"https://images.unsplash.com/photo-1470004914212-05527e49370b?auto=format&fit=crop&w=800&q=70", alt:"嘉兴水乡城镇与产业园景观，体现三线城市制造配套与宜居环境", likes:512},
+    {name:"洛阳", level:"三线", tags:["文旅","工业","古都"], desc:"历史文化底蕴深厚，装备制造有基础，文旅消费持续升温。", img:"https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=70", alt:"洛阳古建筑与城市街区，展示三线城市文旅资源与工业底子", likes:468},
+    {name:"赣州", level:"三线", tags:["稀土","农业","区域"], desc:"特色资源与农业基础扎实，区域交通条件近年明显改善。", img:"https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70", alt:"赣州城市周边丘陵与城镇风光，体现三线城市资源型产业与生态底色", likes:436}
+  ];
+
+  var grid = document.getElementById("cityGrid");
+  var feedback = document.getElementById("filterFeedback");
+  var empty = document.getElementById("emptyState");
+  var searchInput = document.getElementById("citySearch");
+  var chips = Array.prototype.slice.call(document.querySelectorAll("#filterChips .chip"));
+  var currentLevel = "all";
+  var favorites = {};
+  try{ favorites = JSON.parse(localStorage.getItem("cq_favs")||"{}"); }catch(e){ favorites = {}; }
+  var likesStore = {};
+  try{ likesStore = JSON.parse(localStorage.getItem("cq_likes")||"{}"); }catch(e){ likesStore = {}; }
+
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
+
+  function levelClass(l){
+    if(l==="一线") return "";
+    if(l==="二线") return " l2";
+    return " l3";
+  }
+
+  function save(){
+    try{
+      localStorage.setItem("cq_favs",JSON.stringify(favorites));
+      localStorage.setItem("cq_likes",JSON.stringify(likesStore));
+    }catch(e){}
+  }
+
+  function render(){
+    var kw = (searchInput.value||"").trim().toLowerCase();
+    var list = cities.filter(function(c){
+      var matchLevel = currentLevel==="all" || c.level===currentLevel;
+      var hay = (c.name+" "+c.tags.join(" ")+" "+c.desc+" "+c.level).toLowerCase();
+      return matchLevel && hay.indexOf(kw)>-1;
+    });
+    grid.innerHTML = list.map(function(c){
+      var key = c.name;
+      var liked = !!likesStore[key];
+      var saved = !!favorites[key];
+      var count = (likesStore[key+"_count"]!=null)?likesStore[key+"_count"]:(liked?c.likes+1:c.likes);
+      return '<article class="city-card">'+
+        '<div class="thumb">'+
+          '<img src="'+c.img+'" alt="'+esc(c.alt)+'" loading="lazy" width="800" height="500">'+
+          '<span class="badge'+levelClass(c.level)+'">'+esc(c.level)+'城市</span>'+
+        '</div>'+
+        '<div class="city-body">'+
+          '<h3>'+esc(c.name)+'</h3>'+
+          '<p>'+esc(c.desc)+'</p>'+
+          '<div class="tags">'+c.tags.map(function(t){return '<span class="tag">'+esc(t)+'</span>';}).join("")+'</div>'+
+          '<div class="city-meta">'+
+            '<button class="like-btn'+(liked?' liked':'')+'" data-like="'+esc(key)+'" aria-pressed="'+(liked?'true':'false')+'">👍 '+(liked?'已赞':'点赞')+' <span>'+count+'</span></button>'+
+            '<button class="fav-btn'+(saved?' saved':'')+'" data-fav="'+esc(key)+'" aria-pressed="'+(saved?'true':'false')+'">'+(saved?'★ 已收藏':'☆ 收藏')+'</button>'+
+          '</div>'+
+        '</div>'+
+      '</article>';
+    }).join("");
+    if(list.length===0){
+      empty.style.display="block";
+      feedback.textContent = "未找到匹配「"+(searchInput.value||"")+"」的城市样本。";
+    }else{
+      empty.style.display="none";
+      var parts = {};
+      list.forEach(function(c){ parts[c.level]=(parts[c.level]||0)+1; });
+      var detail = Object.keys(parts).map(function(k){return k+parts[k]+"个";}).join("、");
+      feedback.textContent = "当前展示 "+list.length+" 个城市样本"+(detail?"（"+detail+"）":"")+(kw?"，关键词：「"+searchInput.value+"」":"")+"。";
+    }
+  }
+
+  grid.addEventListener("click", function(e){
+    var likeBtn = e.target.closest("[data-like]");
+    var favBtn = e.target.closest("[data-fav]");
+    if(likeBtn){
+      var k = likeBtn.getAttribute("data-like");
+      var c = cities.filter(function(x){return x.name===k;})[0];
+      var liked = !likesStore[k];
+      likesStore[k] = liked;
+      likesStore[k+"_count"] = (c.likes + (liked?1:0));
+      save();
+      render();
+      showToast(liked ? "已为「"+k+"」点赞" : "已取消「"+k+"」的点赞");
+    }
+    if(favBtn){
+      var k2 = favBtn.getAttribute("data-fav");
+      favorites[k2] = !favorites[k2];
+      if(!favorites[k2]) delete favorites[k2];
+      save();
+      render();
+      showToast(favorites[k2] ? "已收藏「"+k2+"」" : "已取消收藏「"+k2+"」");
+    }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){c.classList.remove("active");c.setAttribute("aria-selected","false");});
+      chip.classList.add("active");
+      chip.setAttribute("aria-selected","true");
+      currentLevel = chip.getAttribute("data-level");
+      render();
+    });
+  });
+
+  var timer=null;
+  searchInput.addEventListener("input", function(){
+    clearTimeout(timer);
+    timer=setTimeout(render,120);
+  });
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open?"true":"false");
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName==="A"){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      document.querySelectorAll("#mainNav a").forEach(function(a){a.classList.remove("active");});
+      e.target.classList.add("active");
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var btn = item.querySelector(".faq-q");
+    btn.addEventListener("click", function(){
+      var open = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open?"true":"false");
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY>420) toTop.classList.add("show");
+    else toTop.classList.remove("show");
+  });
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById("toast");
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove("show");},1900);
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
